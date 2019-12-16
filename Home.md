@@ -1,7 +1,7 @@
 Welcome to the `covtobed` wiki!
 
- * [History](History.md)
- * [Installation](Installation.md)
- * [Using covtobed](Using-covtobed.md)
- * [Using coverage](Using-coverage.md)
+ * [History](History)
+ * [Installation](Installation)
+ * [Using covtobed](Using-covtobed)
+ * [Using coverage](Using-coverage)
  
