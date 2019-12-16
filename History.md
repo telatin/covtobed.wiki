@@ -7,4 +7,4 @@
 
 ## coverage
 
-The `coverage` tool, now provided via Docker, is a legacy tool developed to generate internal reports for the MD-PAEDIGREE project.
+The `coverage` tool, now provided via Docker, is a legacy tool developed to generate internal reports for the MD-PAEDIGREE project. It has been used, for example, in the analysis of target enrichment experiments (like [Poloni 2019](https://www.sciencedirect.com/science/article/abs/pii/S1547527118311603?via%3Dihub))
