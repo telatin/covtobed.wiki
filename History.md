@@ -2,7 +2,7 @@
 
 ## covtobed
 
-* **version 0.4**: Bug fix [issue #1]
+* **version 0.4**: Bug fix [issue [#1](https://github.com/telatin/covtobed/issues/1)]
 * **version 0.3**: Bug fixes and added minimum feature length switch. Docker and Singularity images provided, also including the legacy `coverage` tool.
 * **version 0.1**: Rewrite of `coverage` with focus on simplicity and adhesion to UNIX programming philosophy. Released via Miniconda (bioconda channel).
 
