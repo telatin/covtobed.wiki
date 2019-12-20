@@ -45,4 +45,8 @@ done
 ```
 bedtools intersect -a target.bed -b sample.0x.bed > sample.0X_target.bed
 ```
- 
+
+* To obtain a report of the uncovered regions and understand how many samples share the same regions:
+```
+multiIntersectBed -i *.0X_target.bed > report_0X_target.bed
+```
