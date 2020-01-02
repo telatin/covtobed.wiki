@@ -22,7 +22,7 @@ Options:
                         to) than MINLELN (default: 1)
   -v                    prints program version
   --output-strands      outputs coverage and stats separately for each strand
-  --format=CHOICE       output format
+  --format=CHOICE       output format ('bed', default, or 'counts')
 ```
 
 Usage examples:
