@@ -1,3 +1,5 @@
+![Coverage Image](https://raw.githubusercontent.com/telatin/covtobed/master/img/coverage_bam_to_bed.png)
+
 Welcome to the `covtobed` wiki!
 
  * [History](History)
