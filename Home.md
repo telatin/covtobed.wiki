@@ -3,6 +3,9 @@ Welcome to the `covtobed` wiki!
  * [History](History)
  * [Installation](Installation)
  * [Using covtobed](Using-covtobed)
+   * [Detect low-coverage regions](Detect-low-coverage-regions)
+   * [Check coverage by strand](Check-coverage-strandness)
+   * [Calculate the physical coverage](Check-physical-coverage)
  * [Using coverage](Using-coverage)
  
 External documents:
