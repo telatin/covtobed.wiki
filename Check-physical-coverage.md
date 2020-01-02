@@ -13,7 +13,7 @@ Command:
 covtobed --physical-coverage --min 10 test/mp.bam
 ```
 
-Output:
+The output (below) is formatted as a regular BED file, but contains the physical rather than the sequence coverage in the fourth column:
 ```
 NC_001416.1	40	51	10
 NC_001416.1	51	52	11
