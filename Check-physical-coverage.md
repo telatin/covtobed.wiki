@@ -1,6 +1,6 @@
 # Check physical coverage
 
-![Coverage](img/phy.png)
+![Coverage](https://github.com/telatin/covtobed/raw/master/img/phy.png)
 
 The [physical coverage](https://medium.com/ngs-sh/coverage-analysis-from-the-command-line-542ef3545e2c) can be evaluated when analyzing **paired-end** or **mate paired** libraries.
 
