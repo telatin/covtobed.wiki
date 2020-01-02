@@ -26,7 +26,7 @@ Options:
 ```
 
 Usage examples:
- * [Detect low coverage regions](Detect low-coverage regions)
+ * [Detect low-coverage regions](Detect-low-coverage-regions)
 
 ## Split coverage by read strand
 
