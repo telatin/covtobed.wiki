@@ -2,7 +2,9 @@
 
 ![Coverage](https://github.com/telatin/covtobed/raw/master/img/phy.png)
 
-The [physical coverage](https://medium.com/ngs-sh/coverage-analysis-from-the-command-line-542ef3545e2c) can be evaluated when analyzing **paired-end** or **mate paired** libraries.
+The [physical coverage](https://medium.com/ngs-sh/coverage-analysis-from-the-command-line-542ef3545e2c) can be evaluated when analyzing **paired-end** or **mate paired** libraries, in order to measure the coverage between pairs. 
+
+Drops in physical coverage can be used to spot mis-assembled contigs.
 
 In the repository a simulated mate paired library has been aligned and the sorted BAM file is available in `test/mp.bam`.
 
