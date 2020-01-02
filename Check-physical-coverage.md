@@ -1,5 +1,7 @@
 # Check physical coverage
 
+![Coverage](img/phy.png)
+
 The [physical coverage](https://medium.com/ngs-sh/coverage-analysis-from-the-command-line-542ef3545e2c) can be evaluated when analyzing **paired-end** or **mate paired** libraries.
 
 In the repository a simulated mate paired library has been aligned and the sorted BAM file is available in `test/mp.bam`.
