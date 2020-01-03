@@ -9,14 +9,15 @@ The "counts" format will print the reference sequence name in FASTA format (*i. 
 ## Examples
 
 ### BED format
-EMPTY   0       414     0
+```
+EMPTY           0       414     0
 NC_001416.1     0       2       0
 NC_001416.1     2       6       1
 NC_001416.1     6       7       2
 NC_001416.1     7       12      3
-
+```
 ### Counts format
-
+```
 >EMPTY
 0       414
 >NC_001416.1
@@ -27,3 +28,4 @@ NC_001416.1     7       12      3
 4       6
 5       3
 6       1
+```
