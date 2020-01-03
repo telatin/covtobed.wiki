@@ -29,3 +29,4 @@ Usage examples:
  * [Detect low-coverage regions](Detect-low-coverage-regions)
  * [Check coverage by strand](Check-coverage-strandness)
  * [Calculate the physical coverage](Check-physical-coverage)
+ * [Alternative output: "counts"](Output-formats)
