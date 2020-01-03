@@ -1,6 +1,7 @@
 # coverage (covtobed legacy ancestor)
 
 **coverage** was a program developed by Giovanni Birolo, that we included in the [Docker image](https://hub.docker.com/r/andreatelatin/covtobed) of **covtobed**.
+It featured native support for a target regions BED (via `-t`) and a report on covered regions (via `--summary`).
 
 ## Parameters
 
