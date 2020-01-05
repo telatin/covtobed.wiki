@@ -30,4 +30,4 @@ docker run --rm -v $PWD:/data andreatelatin/covtobed covtobed /data/input.bam
 c++ -std=c++11 *.cpp  -I/path/to/libbamtools/  -lbamtools \
 	 -o covtobed -lz
 ```
- * Singularity image can be easily pulled from Docker Hub with `singularity pull andreatelatin/covtobed`.
+ * Singularity image can be easily pulled from Docker Hub with `singularity pull docker:andreatelatin/covtobed`.
