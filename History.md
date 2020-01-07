@@ -9,6 +9,7 @@ It has been used, for example, in the analysis of target enrichment experiments 
 The development of `coverage` was stopped and the core engine rewritten as foundation for the simpler `covtobed`.
 
 ## covtobed
+* **version 0.8**: Improved code comments, removed test constraints;
 * **version 0.7**: Extended tests with TravisCI; Fixed splash screen;
 * **version 0.6**: Bug fix [issue [#2](https://github.com/telatin/covtobed/issues/2)]: physical coverage
 * **version 0.4**: Bug fix [issue [#1](https://github.com/telatin/covtobed/issues/1)]
