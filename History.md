@@ -1,17 +1,20 @@
 ## Coverage and covtobed
 
-## coverage (legacy)
-
-The `coverage` tool, now provided via Docker, is a legacy tool developed to generate internal reports for the [MD-PAEDIGREE](https://web.archive.org/web/20190610062144/http://www.md-paedigree.eu/) project, to analyze the gene panels targeting genes linked to cardiomyopathies. 
-
-It has been used, for example, in the analysis of target enrichment experiments (like [Poloni 2019](https://www.sciencedirect.com/science/article/abs/pii/S1547527118311603?via%3Dihub))
-
-The development of `coverage` was stopped and the core engine rewritten as foundation for the simpler `covtobed`.
-
 ## covtobed
 * **version 0.8**: Improved code comments, removed test constraints;
 * **version 0.7**: Extended tests with TravisCI; Fixed splash screen;
 * **version 0.6**: Bug fix [issue [#2](https://github.com/telatin/covtobed/issues/2)]: physical coverage
 * **version 0.4**: Bug fix [issue [#1](https://github.com/telatin/covtobed/issues/1)]
 * **version 0.3**: Bug fixes and added minimum feature length switch. Docker and Singularity images provided, also including the legacy `coverage` tool.
-* **version 0.1**: Rewrite of `coverage` with focus on simplicity and adhesion to UNIX programming philosophy. Released via Miniconda (bioconda channel).
+* **version 0.1**: Rewrite of `coverage` with focus on simplicity and adhesion to UNIX programming philosophy.
+
+## coverage (legacy)
+
+The `coverage` tool, now provided via Docker, is a legacy tool developed to generate internal reports for the [MD-PAEDIGREE](https://web.archive.org/web/20190610062144/http://www.md-paedigree.eu/) project, to analyze the gene panels targeting genes linked to cardiomyopathies. 
+
+It has been used, for example, in the analysis of target enrichment experiments (like [Poloni 2019](https://www.sciencedirect.com/science/article/abs/pii/S1547527118311603?via%3Dihub))
+
+The development of `coverage` was stopped and the core engine rewritten as foundation for the simpler `covtobed`. 
+
+
+
