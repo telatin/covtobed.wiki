@@ -2,6 +2,7 @@
 
 Welcome to the `covtobed` wiki!
 
+ * [Introduction](Introduction)
  * [History](History)
  * [Installation](Installation)
  * [Using covtobed](Using-covtobed)
