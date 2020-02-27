@@ -16,12 +16,14 @@ The main algorithm is based on a priority queue from the standard library and is
 
 * Stream from and to pipes, like:
 ```
-bwa mem genome.fa reads.fq | samtools view -bS | covtobed --max-cov 1 | bedtools merge > low_coverage.bed
+bwa mem genome.fa reads.fq | samtools view -bS | \
+  covtobed --max-cov 1 | bedtools merge > low_coverage.bed
 ```
 * Can split the coverage [per-strand](Check-coverage-strandness):
 ```
 covtobed --output-strands  panel.bam > coverage.bed
-covtobed --output-strands  tradis.bam  | find_peaks.py --forward > upregulated_regions.bed
+covtobed --output-strands  tradis.bam  | \
+  find_peaks.py --forward > upregulated_regions.bed
 ```
 * Can calculate the [physical coverage](Check-physical-coverage), to evaluate contiguity of assemblies:
 ```
