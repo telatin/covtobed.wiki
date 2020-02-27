@@ -29,6 +29,6 @@ NC_001416.1	73	78	19
 
 ## Example application: misassembly identification
 
-Long insert libraries can be used to validate the correctness of contigs assembled using short reads. A drop of *physical coverage* indicates a **misassembly** in the contig, as depicted in the plot below:
+Long insert libraries can be used to validate the correctness of contigs assembled using short reads. A drop of *physical coverage* indicates a **misassembly** in the contig, as depicted in the plot below, coming from the sequencing of the microalga *[Nannochloropsis gaditana](https://www.sciencedirect.com/science/article/pii/S1674205214602914)*.
 
 ![Misassembly](https://raw.githubusercontent.com/telatin/covtobed/master/img/contig.png)
