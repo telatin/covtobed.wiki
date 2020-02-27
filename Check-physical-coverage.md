@@ -31,4 +31,4 @@ NC_001416.1	73	78	19
 
 Long insert libraries can be used to validate the correctness of contigs assembled using short reads. A drop of *physical coverage* indicates a **misassembly** in the contig, as depicted in the plot below:
 
-![misassembled_contig](﻿https://github.com/telatin/covtobed/raw/master/img/contig.png)
+![Contig](﻿https://github.com/telatin/covtobed/raw/master/img/contig.png)
