@@ -11,6 +11,7 @@ Welcome to the `covtobed` wiki!
    * [Check coverage by strand](Check-coverage-strandness)
    * [Calculate the physical coverage](Check-physical-coverage)
    * [Alternative output: "counts"](Output-formats)
+ * [Performance](Performance) 
  * [Using coverage](Using-coverage)
  
 External documents:
