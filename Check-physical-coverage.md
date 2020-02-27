@@ -26,3 +26,9 @@ NC_001416.1	64	66	17
 NC_001416.1	66	73	18
 NC_001416.1	73	78	19
 ```
+
+## Example application: misassembly identification
+
+Long insert libraries can be used to validate the correctness of contigs assembled using short reads. A drop of *physical coverage* indicates a **misassembly** in the contig, as depicted in the plot below:
+
+![misassembled contig](﻿https://github.com/telatin/covtobed/raw/master/img/contig.png)
