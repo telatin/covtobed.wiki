@@ -20,7 +20,7 @@ NC_001416.1	2774	2778	3	0
 NC_001416.1	2778	2796	1	0
 ```
 
-## Example of usage
+## Strand-specific coverage in TraDIS-Xpress experiments
 
 A recently developed technique called [TraDIS-Xpress](https://quadram.ac.uk/tradis-xpress-whole-genome-assay-triclosan/) and based on TraDIS ([transposon sequencing](https://en.wikipedia.org/wiki/Transposon_sequencing)), allows to screen for essential genes and to evaluate if the overexpression of a gene can improve the adaptation of a bacterium to a specific condition.
 
@@ -36,5 +36,5 @@ For this application, *covtobed* can allows to easily identify regions with a st
 
 
 ### Reference
- - [Press release on TraDIS-Xpress](https://quadram.ac.uk/tradis-xpress-whole-genome-assay-triclosan/), Quadram Institute Bioscience
+ - Quadram Institute Bioscience, [Press release on TraDIS-Xpress](https://quadram.ac.uk/tradis-xpress-whole-genome-assay-triclosan/)
  -  Muhammad Yasir, A. Keith Turner, Sarah Bastkowski, Andrew J. Page, Andrea Telatin, Minh-Duy Phan, Leigh G. Monahan, Aaron E. Darling, Mark A. Webber, Ian G. Charles, [A new massively-parallel transposon mutagenesis approach comparing multiple datasets identifies novel mechanisms of action and resistance to triclosan](https://www.biorxiv.org/content/10.1101/596833v1)
