@@ -18,5 +18,16 @@ NC_001416.1	2767	2772	5	0
 NC_001416.1	2772	2774	4	0
 NC_001416.1	2774	2778	3	0
 NC_001416.1	2778	2796	1	0
-
 ```
+
+## Example of usage
+
+A recently developed technique called [Tradis-Xpress](https://quadram.ac.uk/tradis-xpress-whole-genome-assay-triclosan/) and based on [transposon sequencing](https://en.wikipedia.org/wiki/Transposon_sequencing), allows to screen for essential genes and to evaluate if the overexpression of a gene can improve the adaptation of a bacterium to a specific condition.
+
+![Tradis_Xpress_Example](https://github.com/telatin/covtobed/raw/master/img/tradis.jpg)
+
+The library prepared for Tradis-Xpress is composed by *tags*, DNA fragments that were adjacent to the **transposon** sequence in the genome, hence highlighting transposon insertion sites.
+The lack of coverage in a condition implies that the region with zero coverage is *essential*, as no insertions are tolerated.
+
+The extended version of Tradis, called Tradis-Xpress, also provides an inducible promoter with the transposon, hence a strand specific peak can be interpreted as a site that is promoting the transcription of downstream DNA.
+For this application, *covtobed* can allows to easily identify regions with a strand imbalance.
