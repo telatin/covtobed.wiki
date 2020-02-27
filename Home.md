@@ -5,6 +5,7 @@ Welcome to the `covtobed` wiki!
  * [Introduction](Introduction)
  * [History](History)
  * [Installation](Installation)
+   * [Testing covtobed](Testing)
  * [Using covtobed](Using-covtobed)
    * [Detect low-coverage regions](Detect-low-coverage-regions)
    * [Check coverage by strand](Check-coverage-strandness)
