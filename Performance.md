@@ -10,5 +10,9 @@
 
 When analyzing large genomes it's conventient to compress and index the BED files. **[mosdepth](https://github.com/brentp/mosdepth)** provides a faster alternative and will directly compress and index the produced BED files, and carries in a single tools some feataures that can be useful in human genome resequencing analyses.
 
-We tested the speed using hyperfine:
+
+## How to benchmark covtobed
+
+We tested the speed using hyperfine, and we release the scripts used to compare the speed of bedtools, covtobed and mosdepth in different scenarios. As the results vary depending on the input file used and the operations needed, we recommend - if speed is an important factor - to perform a test on you actual datasets:
+
  - [Benchmark results](https://github.com/telatin/covtobed/tree/master/benchmark#readme)
