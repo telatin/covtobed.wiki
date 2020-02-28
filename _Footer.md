@@ -1,0 +1,1 @@
+<small>[covtobed](https://github.com/telatin/covtobed/wiki) - a simple tool to extract BED coverage tracks from BAM files</small>
