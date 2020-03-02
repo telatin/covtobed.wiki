@@ -5,13 +5,6 @@
 
 For example: if a target enrichment kit aims at capturing a gene, we are interested in understanding if the capture step is effective and we want to detect uncovered regions, not biological deletions.
 
-## Details on coverage calculation
-
-Each mapped read will increment the coverage on the covered region (_i. e._ deletions are counted as covered). The program supports a _mapping quality filter_, but no filter on SAM flags are currently supported, and in the spirit of the tool the filter should be placed upstream as a `samtools view -f FLAG | covtobed`.
-When calculating the `physical coverage` the whole region between the two pairs, including the two mapped reads, is counted once. If an overlap between the two reads exists, it's still counted once.
-
-If a reference chromosome has no alignments at all, it will be printed as being uncovered. The reference chromosomes are printed in the same order as they appear in the SAM header (as it happens with _mosdepth_, while _bedtools_ will print the empty chromosome(s) at the end).
-
 ### Implementation
 
 The code is object-oriented, including an _Input_ class handling the reading, parsing and filtering of alignments and an _Output_ class handling coverage filtering and writing in different formats. 
@@ -20,6 +13,13 @@ The main algorithm is based on a priority queue from the standard library and is
 *covtobed* does **not** parse the CIGAR to evaluate, and thus deletions are not counted as lack of coverage.
 
 When parsing overlappig **paired-ends** the coverage is counted twice in the overlap using the default settings, but - as expected - will be only counted once in [physical coverage](Check-physical-coverage) mode. This is because the standard mode will count how many times a base has been read.
+
+## Details on coverage calculation
+
+Each mapped read will increment the coverage on the covered region (_i. e._ deletions are counted as covered). The program supports a _mapping quality filter_, but no filter on *SAM flags* are currently supported, and in the spirit of the tool the filter should be placed upstream as a `samtools view -f FLAG | covtobed`. By default, *mosdepth* will perform a filter on some flags (_e.g._ PCR duplicates).
+When calculating the `physical coverage` the whole region between the two pairs, including the two mapped reads, is counted once. If an overlap between the two reads exists, it's still counted once.
+
+If a reference chromosome has no alignments at all, it will be printed as being uncovered. The reference chromosomes are printed in the same order as they appear in the SAM header (as it happens with _mosdepth_, while _bedtools_ will print the empty chromosome(s) at the end).
 
 ### Features
 
