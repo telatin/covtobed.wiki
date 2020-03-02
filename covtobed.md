@@ -12,7 +12,7 @@ The main algorithm is based on a priority queue from the standard library and is
 
 *covtobed* does **not** parse the CIGAR to evaluate, and thus deletions are not counted as lack of coverage.
 
-When parsing overlappig **paired-ends** the coverage is counted twice in the overlap using the default settings, but - as expected - will be only counted once in `[--phisical-coverage](Check-physical-coverage)` mode.
+When parsing overlappig **paired-ends** the coverage is counted twice in the overlap using the default settings, but - as expected - will be only counted once in [physical coverage](Check-physical-coverage) mode.
 
 ### Features
 
