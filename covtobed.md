@@ -14,7 +14,7 @@ The main algorithm is based on a priority queue from the standard library and is
 
 When parsing overlappig **paired-ends** the coverage is counted twice in the overlap using the default settings, but - as expected - will be only counted once in [physical coverage](Check-physical-coverage) mode. This is because the standard mode will count how many times a base has been read.
 
-## Details on coverage calculation
+#### Details on coverage calculation
 
 Each mapped read will increment the coverage on the covered region (_i. e._ deletions are counted as covered). The program supports a _mapping quality filter_, but no filter on *SAM flags* are currently supported, and in the spirit of the tool the filter should be placed upstream as a `samtools view -f FLAG | covtobed`. By default, *mosdepth* will perform a filter on some flags (_e.g._ PCR duplicates).
 When calculating the `physical coverage` the whole region between the two pairs, including the two mapped reads, is counted once. If an overlap between the two reads exists, it's still counted once.
