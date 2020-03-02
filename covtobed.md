@@ -16,7 +16,8 @@ When parsing overlappig **paired-ends** the coverage is counted twice in the ove
 
 #### Details on coverage calculation
 
-Each mapped read will increment the coverage on the covered region (_i. e._ deletions are counted as covered). The program supports a _mapping quality filter_, but no filter on *SAM flags* are currently supported, and in the spirit of the tool the filter should be placed upstream as a `samtools view -f FLAG | covtobed`. By default, *mosdepth* will perform a filter on some flags (_e.g._ PCR duplicates).
+Each _mapped_ read will increment the coverage on the covered region (_i. e._ deletions are counted as covered). The program supports a _mapping quality filter_, but no user-defined filters on *SAM flags* are currently supported, and in the spirit of the tool the filter should be placed upstream as a `samtools view -f FLAG | covtobed`. Using the `-a` flag will ignore non-primary alignments, alignments failing vendor QC and PCR duplicates. *mosdepth* will perform a filter on these flags by default.
+
 When calculating the `physical coverage` the whole region between the two pairs, including the two mapped reads, is counted once. If an overlap between the two reads exists, it's still counted once.
 
 If a reference chromosome has no alignments at all, it will be printed as being uncovered. The reference chromosomes are printed in the same order as they appear in the SAM header (as it happens with _mosdepth_, while _bedtools_ will print the empty chromosome(s) at the end).
