@@ -1,8 +1,8 @@
 ## Coverage and covtobed
 
 ## covtobed
-* version 1.0.1**: Support for coverage > 65k [issue [#7](https://github.com/telatin/covtobed/issues/7)], update documentation [incl. issue [#5](https://github.com/telatin/covtobed/issues/5)]
-* **version 1.0**: Finalized tests; Improved code comments; Updated manuscript; Updated Wiki
+* version 1.0.1: Support for coverage > 65k [issue [#7](https://github.com/telatin/covtobed/issues/7)], update documentation [incl. issue [#5](https://github.com/telatin/covtobed/issues/5)]
+* version 1.0: Finalized tests; Improved code comments; Updated manuscript; Updated Wiki
 
 Pre-releases:
 * version 0.8: Removed test constraints; Target Enrichment dataset released;
