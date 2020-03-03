@@ -16,7 +16,7 @@ Some example BAM files are present in the test directory:
 * **demo.bam** is a simulated single-end whole-genome shotgun of Enterobacteria phage lambda
 * **mp.bam** is a simulated mate pairs library of Enterobacteria phage lambda
 * **mock.bam** is a synthetic version of demo.bam that will produce 3 peaks of coverage (20X, 5X, 5X respectively)
-* **[filtered.bam](Test-file:-Filtered)** is a synthetic BAM file containing a valid alignment and non valid flags (PCR duplicate, non primary, failed QC)
+* **[filtered.bam](Test-file-Filtered)** is a synthetic BAM file containing a valid alignment and non valid flags (PCR duplicate, non primary, failed QC)
 * **test_cov.bam** is a synthetic BAM file having a peak per chromosome, and each chromosome is named after the coverage of its peak (e.g. "5X" means expecting a peak of 5X coverage)
 
 What is tested:
