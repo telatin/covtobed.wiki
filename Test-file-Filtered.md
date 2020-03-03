@@ -27,7 +27,7 @@ VALID	9	15	1
 MAPQ0	9	15	1
 ```
 
-If enabling the invalid alignments filter:
+If enabling the invalid alignments filter (new in 1.1.0):
 ```
 ./covtobed test/filtered.bam -m 1 -d
 VALID	0	6	1
