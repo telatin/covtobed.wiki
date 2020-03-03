@@ -2,9 +2,9 @@
 
 ## covtobed
 
-We adopted the [semantic versioning](https://semver.org/).
+:information_source: We adopted the [semantic versioning](https://semver.org/).
 
-Stable releases are released via Miniconda, and are available [here](https://github.com/telatin/covtobed/releases).
+:file_folder: Stable releases are released via Miniconda, and are available [here](https://github.com/telatin/covtobed/releases).
 
 * version 1.1.0: new feature, a switch (`-a`) to discard invalid alignments 
 (PCR duplicates, failing QC, supplementary) *Not released yet*
