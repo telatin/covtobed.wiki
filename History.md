@@ -4,6 +4,8 @@
 
 We adopted the [semantic versioning](https://semver.org/).
 
+Stable releases are released via Miniconda, and are available [here](https://github.com/telatin/covtobed/releases).
+
 * version 1.1.0: new feature, a switch (`-a`) to discard invalid alignments 
 (PCR duplicates, failing QC, supplementary) *Not released yet*
 * version 1.0.1: Support for coverage > 65k [issue [#7](https://github.com/telatin/covtobed/issues/7)], update documentation [incl. issue [#5](https://github.com/telatin/covtobed/issues/5)]
