@@ -1,4 +1,4 @@
-![Coverage Image](https://raw.githubusercontent.com/telatin/covtobed/master/img/coverage_bam_to_bed.png)
+![Coverage Image](https://raw.githubusercontent.com/telatin/covtobed/master/img/covtobed-vignette.png)
 
 Welcome to the `covtobed` wiki!
 
