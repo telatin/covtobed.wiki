@@ -1,8 +1,8 @@
 # coverage (covtobed legacy ancestor)
 
-:warning: This is a legacy program and its use is deprecated - it is only made available to reproduce the analysis performed for the [MD-PAEDIGREE](http://www.md-paedigree.eu/) FP7 project.
+:warning: This is a legacy program and its use is deprecated - it is only made available to reproduce the analysis performed for the [MeTABLE](https://cordis.europa.eu/project/id/645693) and [MD-PAEDIGREE](http://www.md-paedigree.eu/) FP7 project.
 
-**coverage** was a program developed by Giovanni Birolo, that we included in the [Docker image](https://hub.docker.com/r/andreatelatin/covtobed) of **covtobed**.
+**coverage** was a program developed by Giovanni Birolo and Andrea Telatin, that we included in the [Docker image](https://hub.docker.com/r/andreatelatin/covtobed) of **covtobed**.
 It featured native support for a target regions BED (via `-t`) and a report on covered regions (via `--summary`).
 
 ## Parameters
