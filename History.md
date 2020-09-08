@@ -6,7 +6,7 @@
 
 :file_folder: Stable releases are released via Miniconda, and are available [here](https://github.com/telatin/covtobed/releases).
 
-* version 1.1.4: will warn to use `samtools fixmate` on unexpected physical coverage (before: program was terminating with error) [issue #11]
+* version 1.1.4: will warn to use `samtools fixmate` on unexpected physical coverage (before: program was terminating with error) [issue [#11](https://github.com/telatin/covtobed/issues/11)]]
 * version 1.1.2: code cleanup [including Dockerfile], added Code Quality scrutiny and badge
 * version 1.1.0: new feature, a switch (`-a`) to discard invalid alignments 
 (PCR duplicates, failing QC, supplementary) *Not released yet*
