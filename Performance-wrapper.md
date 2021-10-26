@@ -1,4 +1,4 @@
-Using a wrapper and a 11Mb test BAM file:
+Using a wrapper and a 11Mb test BAM file. The wrapper written in Python uses the _communicate_ method from `subprocess`, while the Perl wrapper uses `IPC::Run3`.
 
 | Command | Mean [ms] | Min [ms] | Max [ms] | Relative |
 |:---|---:|---:|---:|---:|
