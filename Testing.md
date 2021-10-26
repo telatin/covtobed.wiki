@@ -2,7 +2,8 @@
 
 [![TravisCI Build Status](https://travis-ci.org/telatin/covtobed.svg?branch=master)](https://travis-ci.org/telatin/covtobed)
 
-This repository is automatically tested at each release by [TravisCI](https://travis-ci.org/telatin/covtobed). The automatic tests will ensure that the code compiles correctly, and the production of different outputs from a test file.
+This repository is automatically tested at each release ~by [TravisCI](https://travis-ci.org/telatin/covtobed)~ 
+[GitHub Actions](https://github.com/telatin/covtobed/actions). The automatic tests will ensure that the code compiles correctly, and the production of different outputs from a test file.
 
 ## Manual testing
 
