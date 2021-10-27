@@ -1,3 +1,5 @@
+*covtobed* algorithm is being ported to Nim, with the addition of new 
+
 ## Benchmarks
 
 Human targeted sequencing of 16 genes (panel)
