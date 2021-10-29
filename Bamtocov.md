@@ -1,4 +1,4 @@
-*covtobed* algorithm is being ported to Nim, with the addition of new 
+*covtobed* algorithm is being [ported to Nim](https://github.com/telatin/bamtocov)
 
 ## Benchmarks
 
