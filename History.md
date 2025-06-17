@@ -6,11 +6,13 @@
 
 :file_folder: Stable releases are released via Miniconda, and are available [here](https://github.com/telatin/covtobed/releases).
 
+* version 1.4.0: **Breaking change**: Default behavior now discards invalid alignments. Added `--keep-invalid-alignments` flag for legacy behavior. Improved error checking for conflicting flags.
+* version 1.3.x: Enhanced filtering and output options
 * version 1.2.0: introduced the `-z` flag to skip reference shorter than a specified length (useful in fragmented metagenomic datasets)
 * version 1.1.4: will warn to use `samtools fixmate` on unexpected physical coverage (before: the program was terminating with error) [issue [#11](https://github.com/telatin/covtobed/issues/11)]
 * version 1.1.2: code cleanup [including Dockerfile], added Code Quality scrutiny and badge
-* version 1.1.0: new feature, a switch (`-a`) to discard invalid alignments 
-(PCR duplicates, failing QC, supplementary) *Not released yet*
+* version 1.1.0: new feature, a switch (`-d, --discard-invalid-alignments`) to discard invalid alignments 
+(PCR duplicates, failing QC, supplementary)
 * version 1.0.1: Support for coverage > 65k [issue [#7](https://github.com/telatin/covtobed/issues/7)], update documentation [incl. issue [#5](https://github.com/telatin/covtobed/issues/5)]
 * version 1.0: Finalized tests; Improved code comments; Updated manuscript; Updated Wiki
 

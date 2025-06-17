@@ -16,7 +16,12 @@ When parsing overlappig **paired-ends** the coverage is counted twice in the ove
 
 #### Details on coverage calculation
 
-Each _mapped_ read will increment the coverage on the covered region (_i. e._ deletions are counted as covered). The program supports a _mapping quality filter_, but no user-defined filters on *SAM flags* are currently supported, and in the spirit of the tool the filter should be placed upstream as a `samtools view -f FLAG | covtobed`. Using the `-a` flag will ignore non-primary alignments, alignments failing vendor QC and PCR duplicates. *mosdepth* will perform a filter on these flags by default.
+Each _mapped_ read will increment the coverage on the covered region (_i. e._ deletions are counted as covered). The program supports a _mapping quality filter_ and as of version 1.4.0, **invalid alignments are discarded by default** (duplicates, failed QC, non-primary alignments). This behavior can be controlled with:
+
+- `--keep-invalid-alignments`: Use legacy behavior (keep all alignments)
+- `-d, --discard-invalid-alignments`: Explicitly discard invalid alignments (now default)
+
+For custom filtering on other SAM flags, the filter should be placed upstream as a `samtools view -f FLAG | covtobed`. *mosdepth* performs similar filtering by default.
 
 When calculating the `physical coverage` the whole region between the two pairs, including the two mapped reads, is counted once. If an overlap between the two reads exists, it's still counted once.
 

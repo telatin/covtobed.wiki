@@ -16,9 +16,16 @@ read1	0	VALID	10	60	6M	*	0	0	CAGATA	IIIII9
 read2	0	MAPQ0	10	0	6M	*	0	0	CACCAA	IIIII9
 ```
 
-If running *covtobed* with minimum coverage 1:
+As of **version 1.4.0**, invalid alignments are **discarded by default**. Running *covtobed* with minimum coverage 1:
 ```
 ./covtobed test/filtered.bam -m 1
+VALID	0	6	1
+VALID	9	15	1
+```
+
+To use the **legacy behavior** (keeping invalid alignments), use `--keep-invalid-alignments`:
+```
+./covtobed test/filtered.bam -m 1 --keep-invalid-alignments
 DUPLI	0	6	1
 FAILQ	0	6	1
 NONPR	99	105	1
@@ -27,7 +34,7 @@ VALID	9	15	1
 MAPQ0	9	15	1
 ```
 
-If enabling the invalid alignments filter (new in 1.1.0):
+The `-d, --discard-invalid-alignments` flag is still available but is now the default behavior:
 ```
 ./covtobed test/filtered.bam -m 1 -d
 VALID	0	6	1

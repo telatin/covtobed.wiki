@@ -1,15 +1,37 @@
-## CircleCI
+## Continuous Integration
 
-[![TravisCI Build Status](https://travis-ci.org/telatin/covtobed.svg?branch=master)](https://travis-ci.org/telatin/covtobed)
+[![GitHub Actions](https://github.com/telatin/covtobed/actions/workflows/c-cpp.yml/badge.svg)](https://github.com/telatin/covtobed/actions/workflows/c-cpp.yml)
 
-This repository is automatically tested at each release ~by [TravisCI](https://travis-ci.org/telatin/covtobed)~ 
-[GitHub Actions](https://github.com/telatin/covtobed/actions). The automatic tests will ensure that the code compiles correctly, and the production of different outputs from a test file.
+This repository is automatically tested at each release by [GitHub Actions](https://github.com/telatin/covtobed/actions). The automatic tests will ensure that the code compiles correctly, and the production of different outputs from a test file.
 
 ## Manual testing
 
-To perform autonomously the tests, there is a script called `./test/test.sh` that assumes:
- - To be invoked from the root of the repository (this is not required, but it's the way TravisCI will invoke it)
- - That a binary called `covtobed` is placed at the root of the repository. This is important, should the binary not being at the root of the repository the test script will attempt copying a pre-compiled binary from the `./binaries` directory.
+### Enhanced Test Suite (v1.4.0+)
+
+As of version 1.4.0, covtobed includes a comprehensive testing framework:
+
+```bash
+# Run all tests (unit, integration, benchmarks)
+cd test
+bash run_tests.sh --all
+
+# Run specific test types
+bash run_tests.sh --unit        # Unit tests with Catch2
+bash run_tests.sh --integration # Enhanced integration tests
+bash run_tests.sh --benchmark   # Performance benchmarks
+```
+
+The enhanced testing suite includes:
+- **Unit tests**: Using Catch2 framework for core classes
+- **Integration tests**: Comprehensive functional testing with colored output
+- **Benchmarks**: Performance testing with Google Benchmark
+- **Test data generation**: Synthetic BAM/SAM file creation
+
+### Legacy Test Script
+
+The original test script `./test/test.sh` is still available and assumes:
+ - To be invoked from the root of the repository (this is not required, but it's the way GitHub Actions will invoke it)
+ - That a binary called `covtobed` is placed at the root of the repository. Should the binary not be at the root, the test script will attempt copying a pre-compiled binary from the `./binaries` directory.
 
 ## What is tested
 
@@ -33,9 +55,9 @@ What is tested:
 ## Example output: all tests pass
 
 ```
-covtobed 1.1.0
+covtobed 1.4.0
 Copyright (C) 2014-2019 Giovanni Birolo and Andrea Telatin
-License MIT.
+https://github.com/telatin/covtobed - License MIT.
 This is free software: you are free to change and redistribute it.
 There is NO WARRANTY, to the extent permitted by law.
  - Compiled binary prints version: PASS 1
